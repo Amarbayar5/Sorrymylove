@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<title>Уучлаарай</title>
+<meta name="claude:search" content="Монгол хэлээр бичсэн, хайртдаа уучлал гуйсан богино захидал маягийн хуудас. Товших бүрд нэг мөр гарч ирж, төгсгөлд нь уйлж буй баавгай зүрх тэвэрч, SORRY самбар барьсан, хажууд нь туулайтай хөдөлгөөнт дүрс гарна. Үүр цайх үеийн зөөлөн өнгөтэй.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e9edf4; --ink:#2b3047; --soft:#5d6482; --rose:#c24f6b; --sun:#f2b8a8; --line:#cfd6e4;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+:root:not([data-theme="light"]){}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#232842; --ink:#eceaf2; --soft:#a9aec8; --rose:#ef8da4; --sun:#e0907f; --line:#3a4064;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#232842; --ink:#eceaf2; --soft:#a9aec8; --rose:#ef8da4; --sun:#e0907f; --line:#3a4064;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{
+  margin:0;min-height:100%;background:var(--bg);color:var(--ink);
+  font-family:"Lora",Georgia,"Times New Roman",serif;font-size:1.125rem;line-height:1.75;
+  overflow-x:hidden;
+}
+.sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.sun{
+  position:absolute;left:50%;bottom:-9rem;width:18rem;height:18rem;margin-left:-9rem;
+  border-radius:50%;background:var(--sun);opacity:.55;
+  animation:rise 2.6s cubic-bezier(.2,.7,.2,1) both;
+}
+@keyframes rise{from{transform:translateY(12rem);opacity:0}to{transform:translateY(0);opacity:.55}}
+main{
+  position:relative;max-width:34rem;margin:0 auto;
+  padding:4.5rem 1.5rem 5rem;min-height:100vh;
+}
+h1{
+  font-family:"Marck Script","Segoe Script","Brush Script MT",cursive;
+  font-weight:400;font-size:clamp(3.4rem,15vw,5.2rem);line-height:1;margin:0 0 2.5rem;color:var(--rose);
+}
+.line{margin:0 0 1.4rem;animation:in .7s ease both}
+.line.key{color:var(--rose);font-style:italic}
+@keyframes in{from{opacity:0}to{opacity:1}}
+button{
+  font:inherit;cursor:pointer;color:var(--ink);background:transparent;
+  border:1px solid var(--soft);border-radius:999px;padding:.6rem 1.5rem;margin:.4rem .6rem .4rem 0;
+  transition:background .2s,color .2s,border-color .2s;
+}
+button:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button.yes{border-color:var(--rose);color:var(--rose)}
+button.yes:hover{background:var(--rose);color:var(--bg);border-color:var(--rose)}
+button:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+#end{margin-top:2.2rem;padding-top:1.4rem;border-top:1px solid var(--line);text-align:center}
+#end svg{width:100%;max-width:26rem;height:auto;overflow:visible}
+.final{font-family:"Marck Script","Segoe Script","Brush Script MT",cursive;font-size:clamp(2.2rem,9vw,3.2rem);line-height:1.15;color:var(--rose);margin:1rem 0 0;animation:in 1s ease both}
+.tear{transform-box:fill-box;animation:tear 1.8s ease-in infinite}
+.tear.b{animation-delay:.9s}
+@keyframes tear{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(34px);opacity:0}}
+.hrt{transform-box:fill-box;transform-origin:center;animation:beat 1.2s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+.sign{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
+.ear{transform-box:fill-box;transform-origin:50% 100%;animation:ear 2.4s ease-in-out infinite}
+@keyframes ear{0%,100%{transform:rotate(0)}50%{transform:rotate(-8deg)}}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){
+  .sun,.line,.final,.tear,.hrt,.sign,.ear{animation:none}
+}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><div class="sun"></div></div>
+<main>
+  <h1>Уучлаарай</h1>
+
+  <div id="lines">
+    <p class="line">Би чамд хэлэх үгээ олж чадалгүй удлаа. Одоо тайван бодож, зүйл бүрийг эргэн харлаа.</p>
+    <p class="line" hidden>Би мэдрэмжгүй байсан. Чиний сэтгэлийг анзаарч, сонсох ёстой үедээ өнгөрөөчихсөн юм байна. Үүнийг одоо ойлголоо.</p>
+    <p class="line key" hidden>Гэхдээ нэг зүйлийг мэдээсэй гэж хүсэж байна. Би чиний хайрыг хэзээ ч тоохгүй байгаагүй.</p>
+    <p class="line" hidden>Чиний хайр надад чухал биш, хамаагүй гэж би хэзээ ч бодож байгаагүй. Тэгж бодож байсан бол энэ үгсийг бичихгүй байсан.</p>
+    <p class="line" hidden>Би илүү сонсохыг, илүү анзаарахыг, чамд хайраа үйлдлээрээ харуулахыг хичээнэ.</p>
+  </div>
+
+  <button id="next" type="button">Цааш</button>
+
+  <section id="end" hidden>
+    <svg viewBox="0 0 400 300" role="img" aria-label="Уйлж буй баавгай зүрх тэвэрч, SORRY гэсэн самбар барьсан. Хажууд нь үүргэвчтэй туулай уйлж байна.">
+      <!-- туулай -->
+      <rect x="84" y="212" width="20" height="38" rx="7" fill="#c24f6b"/>
+      <g class="ear"><ellipse cx="48" cy="128" rx="9" ry="30" fill="#f7f3f5" stroke="#b7a9b2" stroke-width="1.5"/><ellipse cx="48" cy="131" rx="4" ry="20" fill="#f4b6c4"/></g>
+      <g class="ear" style="animation-delay:.6s"><ellipse cx="74" cy="128" rx="9" ry="30" fill="#f7f3f5" stroke="#b7a9b2" stroke-width="1.5"/><ellipse cx="74" cy="131" rx="4" ry="20" fill="#f4b6c4"/></g>
+      <ellipse cx="60" cy="246" rx="32" ry="42" fill="#f7f3f5" stroke="#b7a9b2" stroke-width="1.5"/>
+      <path d="M86 214 Q90 232 88 252" stroke="#8e3a52" stroke-width="3" fill="none"/>
+      <circle cx="60" cy="176" r="30" fill="#f7f3f5" stroke="#b7a9b2" stroke-width="1.5"/>
+      <circle cx="50" cy="172" r="3.2" fill="#3a3550"/><circle cx="70" cy="172" r="3.2" fill="#3a3550"/>
+      <ellipse cx="60" cy="181" rx="4" ry="3" fill="#e58aa0"/>
+      <path d="M53 192 Q60 186 67 192" stroke="#3a3550" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <path class="tear" d="M0 0 C-3 5 -4 8 0 8 C4 8 3 5 0 0Z" transform="translate(50 177)" fill="#6fb3e8"/>
+      <path class="tear b" d="M0 0 C-3 5 -4 8 0 8 C4 8 3 5 0 0Z" transform="translate(70 177)" fill="#6fb3e8"/>
+      <ellipse cx="46" cy="270" rx="9" ry="6" fill="#f7f3f5" stroke="#b7a9b2" stroke-width="1.5"/><ellipse cx="74" cy="270" rx="9" ry="6" fill="#f7f3f5" stroke="#b7a9b2" stroke-width="1.5"/>
+      <!-- баавгай -->
+      <circle cx="160" cy="88" r="19" fill="#9b6b52"/><circle cx="160" cy="90" r="9" fill="#d9b79c"/>
+      <circle cx="240" cy="88" r="19" fill="#9b6b52"/><circle cx="240" cy="90" r="9" fill="#d9b79c"/>
+      <ellipse cx="200" cy="238" rx="56" ry="56" fill="#9b6b52"/>
+      <ellipse cx="200" cy="240" rx="36" ry="40" fill="#d9b79c"/>
+      <circle cx="200" cy="130" r="52" fill="#9b6b52"/>
+      <ellipse cx="200" cy="149" rx="21" ry="15" fill="#d9b79c"/>
+      <ellipse cx="200" cy="142" rx="6.5" ry="4.5" fill="#3a2a24"/>
+      <circle cx="178" cy="124" r="4.5" fill="#2b1f1a"/><circle cx="222" cy="124" r="4.5" fill="#2b1f1a"/>
+      <path d="M166 112 L188 104" stroke="#2b1f1a" stroke-width="3" stroke-linecap="round"/><path d="M212 104 L234 112" stroke="#2b1f1a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M190 160 Q200 151 210 160" stroke="#2b1f1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <path class="tear" d="M0 0 C-4 6 -5 10 0 10 C5 10 4 6 0 0Z" transform="translate(178 130)" fill="#6fb3e8"/>
+      <path class="tear b" d="M0 0 C-4 6 -5 10 0 10 C5 10 4 6 0 0Z" transform="translate(222 130)" fill="#6fb3e8"/>
+      <g transform="translate(200 232)"><path class="hrt" d="M0 20 C-44 -10 -26 -42 0 -20 C26 -42 44 -10 0 20Z" fill="#e0536f"/></g>
+      <ellipse cx="170" cy="246" rx="13" ry="11" fill="#9b6b52"/><ellipse cx="230" cy="246" rx="13" ry="11" fill="#9b6b52"/>
+      <!-- самбар -->
+      <path d="M246 232 L322 240" stroke="#9b6b52" stroke-width="20" stroke-linecap="round"/>
+      <g class="sign">
+        <rect x="322" y="150" width="5" height="92" fill="#b58a62"/>
+        <rect x="266" y="96" width="120" height="62" rx="8" fill="#fff" stroke="#c24f6b" stroke-width="3"/>
+        <text x="326" y="137" text-anchor="middle" font-family="Lora,Georgia,serif" font-size="28" font-weight="500" fill="#c24f6b">SORRY</text>
+      </g>
+      <circle cx="324" cy="240" r="11" fill="#9b6b52"/>
+    </svg>
+    <p class="final">Намайг үнэхээрээ уучлаарай</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  var lines = document.querySelectorAll('#lines .line');
+  var next = document.getElementById('next');
+  var end = document.getElementById('end');
+  var shown = 1;
+
+  next.addEventListener('click', function(){
+    if (shown < lines.length) {
+      lines[shown].hidden = false;
+      lines[shown].scrollIntoView({behavior:'smooth', block:'center'});
+      shown++;
+    }
+    if (shown >= lines.length) {
+      next.hidden = true;
+      end.hidden = false;
+      end.scrollIntoView({behavior:'smooth', block:'center'});
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
